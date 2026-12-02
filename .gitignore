@@ -1,0 +1,16 @@
+
+# Java compiled files
+*.class
+*.jar
+*.war
+
+# Maven output
+backend/target/
+
+# IDE files
+.vscode/
+.idea/
+
+# Environment files and secrets
+.env
+.env.*
